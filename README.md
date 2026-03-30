@@ -3,43 +3,62 @@
 <h3 align="center">⚔️ Ethical Hacker | Termux Developer | OSINT & Cybersecurity Enthusiast</h3>
 
 <p align="center">
-  <img align="right" src="https://media.tenor.com/rePDfDWO3XoAAAAd/hacking.gif" width="300"/>
+  <!-- Hacker sitting at terminal -->
+  <img src="https://media.giphy.com/media/L3e7Lxj3U5HBXqPf43/giphy.gif" width="400"/>
+</p>
+
+<p align="center">
   <em>"I break systems to understand them, not to destroy."</em>
 </p>
 
 ---
 
-## 🌱 What I’m learning
+## 🛸 Cyber Signature
+<p align="center">
+  <!-- Floating Name Effect (animated GIF) -->
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=~S~a~f~w~a~n~;Ethical+Hacker;Python+Dev;Termux+Tools" alt="Safwan Floating" />
+</p>
+
+---
+
+## 💻 Code & Network Simulation
+<p align="center">
+  <!-- Code running simulation -->
+  <img src="https://media.giphy.com/media/3oEjI6SIIHBdRxXI40/giphy.gif" width="500"/>
+</p>
+
+<p align="center">
+  <!-- Network scanning effect -->
+  <img src="https://media.giphy.com/media/3o7TKP1mCkU9zXQ0yY/giphy.gif" width="500"/>
+</p>
+
+---
+
+## 🌱 What I’m Learning
 - Advanced Ethical Hacking & Cybersecurity
-- AI-based monitoring tools
-- Advanced OSINT & Networking Techniques
+- OSINT & Networking Techniques
+- AI-based Monitoring Tools
 
 ---
 
 ## ⚡ Skills
-- **Programming & Scripting:** Python, Java, Go, C++
-- **Web & Frontend:** HTML, CSS, JavaScript, Angular, React, Next.js
-- **Mobile & Automation:** Android, Termux Tools, NativeScript
-- **DevOps / Cloud:** Docker, Azure, Firebase, Appwrite
-- **Data / AI / Analytics:** TensorFlow, Seaborn, Hadoop, Cassandra
-- **Tools & OS:** Linux, Git, Photoshop, Illustrator, Adobe XD
-- **Database / Backend:** MySQL, Oracle, Redis, Django, Node.js
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue"/>
+  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+</p>
 
 ---
 
 ## 🔥 Projects
-- **IP Tracker Tool** – Track IP & device info in real-time (Python + Termux)  
-- **Live Location Tracker** – Secure location monitoring with Telegram alerts  
-- **CamPhish Tool** – Phishing toolkit with photo capture & Telegram logging  
-- **Termux Auto Setup Script** – Fully styled hacker setup for Termux  
-- **AI Image Monitoring** – Detect unauthorized use of images & auto-report
-
----
-
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical" alt="GitHub Stats"/>
-</p>
+- **IP Tracker Tool** – Real-time device & IP monitoring (Python + Termux)  
+- **Live Location Tracker** – Secure location tracking with Telegram alerts  
+- **CamPhish Toolkit** – Phishing & camera capture for ethical testing  
+- **Termux Auto Setup Script** – Fully styled hacker environment setup  
+- **AI Image Monitoring** – Detect unauthorized use of images & auto-report  
 
 ---
 
@@ -58,17 +77,12 @@
 
 ---
 
-## ⚡ Fun Fact
-I like to experiment with hacking challenges, build tools, and learn new exploits ethically.
+## 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical" alt="GitHub Stats"/>
+</p>
 
 ---
 
-## 🏷️ Languages / Tools Badge Grid
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue"/>
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-</p>
+## ⚡ Fun Fact
+I like experimenting with hacking challenges, building tools, and learning new exploits ethically.
