@@ -2,7 +2,7 @@
 <h3 align="center">⚔️ Ethical Hacker | Termux Developer | OSINT & Cybersecurity Enthusiast</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/username/repository_name/main/hacker-hand.gif" alt="Hacker reaching hand animation" width="500"/>
+  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hacking_gif/hacking_gif.gif" alt="Hacking GIF" width="300" align="right"/>
   <br>
   <em>"I break systems to understand them, not to destroy."</em>
 </p>
@@ -16,19 +16,22 @@
 
 ---
 
-## 👨‍💻 Under the Hood: Termux & Operations
+## 👨‍💻 Operational View (Added Animations from your image)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/username/repository_name/main/javascript-code.gif" alt="Javascript code analysis animation" width="400" align="right"/>
+  <img src="https://i.ibb.co/L9H8bXJ/code-run.gif" alt="Javascript code analysis animation" width="400" align="left"/>
+  <br>
 </p>
-এখানে আমি আমার টার্মাক্স ডেভেলপমেন্টের কাজ এবং ব্যাকএন্ড স্ক্রিপ্টিং-এর লাইভ দৃশ্য রাখার জন্য একটি সেকশন তৈরি করেছি। পাশের কোড এনিমেশনটি Javascript-ভিত্তিক একটি মনিটরিং স্ক্রিপ্ট।
-
 <br clear="all">
 
+এখানে আমি আমার টার্মাক্স ডেভেলপমেন্টের কাজ এবং ব্যাকএนด์ স্ক্রিপ্টিং-এর লাইভ দৃশ্য রাখার জন্য একটি সেকশন তৈরি করেছি। পাশের কোড এনিমেশনটি Javascript-ভিত্তিক একটি মনিটরিং স্ক্রিপ্ট।
+
+<br>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/username/repository_name/main/matrix-terminal.gif" alt="Green hacking matrix terminal interface" width="600"/>
+  <img src="https://i.ibb.co/v3Cq5Ym/hacker-typing.gif" alt="Green hacking matrix terminal interface" width="600"/>
   <br>
-  <img src="https://raw.githubusercontent.com/username/repository_name/main/cartoon-hacker.gif" alt="Cartoon hacker at computer animation" width="200"/>
+  <img src="https://i.ibb.co/sK0tF9J/hacking-tools.gif" alt="Cartoon hacker at computer animation" width="200"/>
 </p>
 
 ---
